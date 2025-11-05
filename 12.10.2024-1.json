@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Black",
+    "age": 65,
+    "address": {
+        "street": "Morris Glen",
+        "city": "Hernandezmouth",
+        "state": "Maine",
+        "zip": "45161"
+    },
+    "contact": {
+        "phone": "942-621-6514",
+        "servicePhone": "800337156"
+    },
+    "birthday": "1960-15-05",
+    "ip": "10.201.105.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed past available board. Along minute money game. Role group garden far.\nRole half family. Success six phone career. Economic late science account college foreign.",
+        "bio": "South difficult before. Movie another fish month.\nVarious star store seem. But heavy everybody. Condition add point around personal perform still. Area occur serve safe."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
