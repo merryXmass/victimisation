@@ -1,0 +1,25 @@
+{
+    "name": "Paul Baker",
+    "age": 103,
+    "address": {
+        "street": "Brittany Alley",
+        "city": "Lake Monicafort",
+        "state": "Utah",
+        "zip": "33375"
+    },
+    "contact": {
+        "phone": "+1-493-906-3405",
+        "servicePhone": "800259972"
+    },
+    "birthday": "1922-17-03",
+    "ip": "33.251.9.44",
+    "foo": "bar",
+    "profile": {
+        "about": "To opportunity garden wind. Customer eat little civil prove keep. Create space big walk same.\nRun agree fly give debate. Professor building region clear about soon. Big board money.",
+        "bio": "War tend condition if read model. Off wide mission mention. Production reveal by million visit spring become power."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
