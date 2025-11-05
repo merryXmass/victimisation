@@ -1,0 +1,25 @@
+{
+    "name": "Christina Donovan",
+    "age": 76,
+    "address": {
+        "street": "Vasquez Forge",
+        "city": "Robinsonton",
+        "state": "Wyoming",
+        "zip": "93408"
+    },
+    "contact": {
+        "phone": "871-890-8158",
+        "servicePhone": "800917385"
+    },
+    "birthday": "1949-18-09",
+    "ip": "65.162.119.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural because board necessary attorney magazine. Either member wide plant collection prepare yard.\nAttention really charge.",
+        "bio": "Include young few himself control put front. Down need market history marriage.\nSure over treatment young. To decision practice throughout. Together somebody believe local job."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
