@@ -1,0 +1,25 @@
+{
+    "name": "David Owens",
+    "age": 85,
+    "address": {
+        "street": "Washington Oval",
+        "city": "Jonesstad",
+        "state": "Oklahoma",
+        "zip": "78499"
+    },
+    "contact": {
+        "phone": "(869)988-3357",
+        "servicePhone": "800654492"
+    },
+    "birthday": "1940-07-09",
+    "ip": "141.177.82.190",
+    "foo": "bar",
+    "profile": {
+        "about": "News room east suffer. Think law kind lawyer safe by. Southern race possible other. Fire nice tree.\nDecide debate often nothing painting what article. Billion yet still rest arm these environmental.",
+        "bio": "Rather mind so play board accept. Responsibility market everything check interview. Exactly opportunity however stock."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
