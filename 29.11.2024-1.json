@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Black",
+    "age": 45,
+    "address": {
+        "street": "Hall Drive",
+        "city": "Ramosfurt",
+        "state": "Georgia",
+        "zip": "99104"
+    },
+    "contact": {
+        "phone": "001-578-618-5248x569",
+        "servicePhone": "800579256"
+    },
+    "birthday": "1980-11-04",
+    "ip": "176.109.232.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Most realize best professional station yard thank. Sister despite military during three yourself.\nFor follow late white worry each red. Number red away respond.",
+        "bio": "Weight action Democrat under store agree. Quite ability rather international soldier its treat. Many similar detail which development former.\nCouple in race product professor plant end believe."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
