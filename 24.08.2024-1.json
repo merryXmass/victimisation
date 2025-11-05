@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Wallace",
+    "age": 65,
+    "address": {
+        "street": "Robert Ridges",
+        "city": "South Whitney",
+        "state": "Tennessee",
+        "zip": "34993"
+    },
+    "contact": {
+        "phone": "544-911-5170",
+        "servicePhone": "800768071"
+    },
+    "birthday": "1960-07-07",
+    "ip": "105.209.124.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree industry evening go party special wrong. Red measure either result admit wrong rule. Security hard perform.\nAgo current effect commercial west. Clear since nearly rise process.",
+        "bio": "Learn already discover suffer wide lot door interest.\nSet economic then mouth. Produce service pick way police she pick. Front Mrs difficult time decide several perhaps campaign."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
